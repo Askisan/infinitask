@@ -1,0 +1,13 @@
+#define IDI_APP        101
+#define IDD_TASK       200
+#define IDC_LBL_TEXT   201
+#define IDC_TEXT       202
+#define IDC_LBL_TYPE   203
+#define IDC_TYPE       204
+#define IDC_LBL_PARAM  205
+#define IDC_DOW        206
+#define IDC_DOM        207
+#define IDC_DATE       208
+#define IDC_YDATE      209
+#define IDC_NOW        210
+#define IDC_HINT       211

@@ -1,0 +1,51 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "InfiniTask",
+  "version": "2.0.0",
+  "identifier": "com.infinitask.app",
+  "build": {
+    "frontendDist": "../src"
+  },
+  "app": {
+    "withGlobalTauri": true,
+    "macOSPrivateApi": true,
+    "windows": [
+      {
+        "label": "main",
+        "title": "InfiniTask",
+        "width": 460,
+        "height": 680,
+        "minWidth": 400,
+        "minHeight": 560,
+        "decorations": false,
+        "transparent": true,
+        "shadow": true,
+        "visible": false,
+        "center": true
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["deb", "appimage", "dmg", "app"],
+    "category": "Productivity",
+    "shortDescription": "Безкінечні задачі — утиліта-нагадувалка",
+    "longDescription": "InfiniTask — локальна утиліта для задач і нагадувань: повторювані задачі, час, підзадачі, віджет на робочому столі, трей.",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "linux": {
+      "deb": { "depends": [] }
+    },
+    "macOS": {
+      "minimumSystemVersion": "10.15"
+    }
+  }
+}

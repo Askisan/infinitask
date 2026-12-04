@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>InfiniTask</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="root">
+    <header class="titlebar" data-tauri-drag-region>
+      <div class="brand" data-tauri-drag-region>
+        <span class="logo" data-tauri-drag-region><svg viewBox="0 0 24 24"><path d="M12 12c-2-2.7-3.6-4-5.3-4a4 4 0 0 0 0 8c1.7 0 3.3-1.3 5.3-4zm0 0c2 2.7 3.6 4 5.3 4a4 4 0 0 0 0-8c-1.7 0-3.3 1.3-5.3 4z"/></svg></span>
+        <span data-tauri-drag-region>InfiniTask</span>
+      </div>
+      <div class="tb-buttons">
+        <button class="tb" data-act="settings" title="Налаштування" id="tb-settings"></button>
+        <button class="tb" data-act="pin" title="Закріпити на робочому столі" id="tb-pin"></button>
+        <button class="tb" data-act="min" title="Згорнути" id="tb-min"></button>
+        <button class="tb close" data-act="close" title="Сховати в трей" id="tb-close"></button>
+      </div>
+    </header>
+    <main id="page"></main>
+    <div id="toast" class="toast hidden"></div>
+    <div class="rz n" data-resize="North"></div><div class="rz s" data-resize="South"></div>
+    <div class="rz e" data-resize="East"></div><div class="rz w" data-resize="West"></div>
+    <div class="rz ne" data-resize="NorthEast"></div><div class="rz nw" data-resize="NorthWest"></div>
+    <div class="rz se" data-resize="SouthEast"></div><div class="rz sw" data-resize="SouthWest"></div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
