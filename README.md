@@ -100,7 +100,7 @@ sh windows/build.sh
 cd desktop && npm install && npx tauri build
 ```
 
-Реліз збирається автоматично через GitHub Actions ([`.github/workflows/release.yml`](.github/workflows/release.yml)), коли пушиться тег `v*`.
+Усі платформи збираються автоматично через GitHub Actions ([`.github/workflows/release.yml`](.github/workflows/release.yml)) при кожному пуші. Новий реліз: **Actions → «Збірка та реліз» → Run workflow** (вказати версію, напр. `v2.0.1`) або пуш тега `v*`.
 
 ## 📄 Ліцензія
 
